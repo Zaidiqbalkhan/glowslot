@@ -1,5 +1,7 @@
 # GlowSlot — Salon Booking & Management System
 
+**Live demo:** https://glowslot-zaidiqbalkhan.netlify.app/
+
 GlowSlot is a booking and day-to-day management web app for salons and
 barbershops. Customers book a service with a specific staff member at a real
 available time slot; the salon sees the whole day — appointments, revenue and
